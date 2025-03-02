@@ -4,7 +4,7 @@ This is my notebook where I'll be saving notes, chatgpt answers and other stuff 
 
 # 1. Web conceptualization:
 
-### 1. ## **Interactive Map**
+### 1. **Interactive Map**
    - **Zoom-Based Interaction:** Start with a map centered on your area of interest. The zoom functionality should be dynamic—points of interest (POIs) should appear more clearly as you zoom in. Larger POIs should appear with less zoom, while smaller ones would require you to zoom in more.
    - **Fun Icons for POIs:** Use playful, colorful icons or illustrations for different types of POIs (e.g., a beach with a sun icon, a museum with an easel or painting, etc.). This will add to the child-like, fun aspect of the site.
 
